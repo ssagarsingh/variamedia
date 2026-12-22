@@ -1,0 +1,136 @@
+/* VariaMedia Admin Variation Panel Styles */
+
+.variamedia-variation-panel {
+	margin-top: 12px;
+	padding: 12px;
+	background: #f9fafb;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.variamedia-panel-header {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-bottom: 10px;
+}
+
+.variamedia-panel-note {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.variamedia-section-label {
+	display: block;
+	font-weight: 600;
+	font-size: 12px;
+	margin-bottom: 6px;
+}
+
+.variamedia-order-list {
+	list-style: none;
+	margin: 0 0 12px;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.variamedia-order-item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 8px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	cursor: grab;
+}
+
+.variamedia-order-item.is-dragging {
+	opacity: 0.5;
+}
+
+.variamedia-order-item--video {
+	border-color: #2271b1;
+}
+
+.variamedia-order-thumb,
+.variamedia-order-badge {
+	width: 32px;
+	height: 32px;
+	object-fit: cover;
+	border-radius: 2px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: #f0f0f1;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+.variamedia-order-label {
+	font-size: 12px;
+	max-width: 140px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.variamedia-order-controls {
+	display: inline-flex;
+	gap: 2px;
+}
+
+.variamedia-order-empty {
+	color: #646970;
+	font-size: 12px;
+	font-style: italic;
+}
+
+.variamedia-videos-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 10px;
+}
+
+.variamedia-video-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	padding: 10px;
+}
+
+.variamedia-video-card__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.variamedia-video-card__body {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.variamedia-video-card__media-row,
+.variamedia-video-card__toggles,
+.variamedia-panel-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.variamedia-invalid {
+	border-color: #d63638 !important;
+}
+
+.variamedia-inline-errors {
+	margin-top: 8px;
+	color: #b32d2e;
+	font-size: 12px;
+	font-weight: 500;
+}

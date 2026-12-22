@@ -1,6 +1,6 @@
 # VariaMedia – Variation Gallery and Video for WooCommerce
 
-**Status:** Phase 1 & Phase 2 (Foundation & Technical Audit) — **Awaiting Architecture Approval**
+**Status:** V1.0.0-alpha.1 Generated (`develop` branch) — **JS verified; PHP/WordPress live runtime tests pending**
 
 VariaMedia is a lightweight, secure, modular WordPress plugin that extends **WooCommerce 11.1+ native variation galleries** with video support (self-hosted MP4/WebM, YouTube, Vimeo, and validated direct MP4 URLs) and verified compatibility adapters across popular WordPress themes and page builders.
 
