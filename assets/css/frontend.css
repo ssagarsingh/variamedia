@@ -1,0 +1,157 @@
+/* VariaMedia Frontend Styles — lightweight, responsive, RTL-safe */
+
+.variamedia-video-facade {
+	position: relative;
+	width: 100%;
+	background: #111;
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.variamedia-video-poster {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.variamedia-play-button {
+	position: absolute;
+	inset: 0;
+	margin: auto;
+	width: 68px;
+	height: 68px;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(17, 17, 17, 0.78);
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.variamedia-play-button:hover,
+.variamedia-play-button:focus-visible {
+	background: rgba(17, 17, 17, 0.94);
+	transform: scale(1.06);
+	outline: 3px solid #fff;
+	outline-offset: 2px;
+}
+
+.variamedia-play-icon {
+	display: block;
+	width: 0;
+	height: 0;
+	border-style: solid;
+	border-width: 13px 0 13px 22px;
+	border-color: transparent transparent transparent #fff;
+	margin-inline-start: 4px;
+}
+
+.variamedia-player-frame,
+.variamedia-player-video {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+	background: #000;
+}
+
+.variamedia-video-error {
+	padding: 1rem;
+	color: #fff;
+	text-align: center;
+	font-size: 0.95rem;
+}
+
+/* Self-contained fallback widget & shortcode */
+.variamedia-gallery {
+	position: relative;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.variamedia-gallery__stage {
+	position: relative;
+	width: 100%;
+	background: #f6f7f8;
+	overflow: hidden;
+}
+
+.variamedia-gallery__image {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.variamedia-gallery__nav {
+	position: absolute;
+	top: 42%;
+	z-index: 2;
+	width: 40px;
+	height: 40px;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.9);
+	color: #111;
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.variamedia-gallery__nav:focus-visible {
+	outline: 2px solid #111;
+	outline-offset: 2px;
+}
+
+.variamedia-gallery__nav--prev {
+	inset-inline-start: 10px;
+}
+
+.variamedia-gallery__nav--next {
+	inset-inline-end: 10px;
+}
+
+.variamedia-gallery__thumbs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.variamedia-gallery__thumb {
+	width: 68px;
+	height: 68px;
+	padding: 0;
+	border: 2px solid transparent;
+	background: #f1f1f1;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.variamedia-gallery__thumb.is-active {
+	border-color: #111;
+}
+
+.variamedia-gallery__thumb:focus-visible {
+	outline: 2px solid #005fcc;
+	outline-offset: 2px;
+}
+
+.variamedia-gallery__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.variamedia-play-button {
+		transition: none;
+	}
+}
