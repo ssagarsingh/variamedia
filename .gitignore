@@ -1,0 +1,43 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build artifacts
+/assets/css/*.map
+/assets/js/*.map
+/dist/
+/build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+
+# WordPress / local dev
+wp-config.php
+wp-content/
+*.sql
+*.sqlite
+
+# Testing & coverage
+/.phpunit.result.cache
+/coverage/
+/playwright-report/
+/test-results/
+/.phpcs-cache
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
